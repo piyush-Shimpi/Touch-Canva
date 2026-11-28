@@ -7,6 +7,20 @@ bpy.ops.wm.open_mainfile(filepath=os.path.join(os.path.dirname(os.path.abspath(_
 sc = bpy.context.scene
 sc.render.resolution_percentage = pct
 sc.cycles.samples = spp
+if os.environ.get("GPU") == "1":                      # laptop: RTX via OptiX (falls back to CUDA)
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    for dev_type in ("OPTIX", "CUDA"):
+        try:
+            prefs.compute_device_type = dev_type
+            prefs.get_devices()
+            if any(d.type == dev_type for d in prefs.devices):
+                break
+        except TypeError:
+            continue
+    for d in prefs.devices:
+        d.use = d.type != "CPU"
+    sc.cycles.device = "GPU"
+    print("GPU render:", prefs.compute_device_type, [d.name for d in prefs.devices if d.use], flush=True)
 sc.view_settings.exposure = float(os.environ.get("EXPOSURE", sc.view_settings.exposure))
 sc.timeline_markers.clear()
 out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "frames")
