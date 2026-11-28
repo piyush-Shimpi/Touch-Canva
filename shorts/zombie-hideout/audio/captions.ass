@@ -25,7 +25,7 @@ Dialogue: 1,0:00:16.33,0:00:19.67,Label,,0,0,0,,{\pos(510,400)}{\fscx70\fscy70\t
 Dialogue: 1,0:00:19.67,0:00:21.83,Label,,0,0,0,,{\pos(510,400)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GLOW HIDDEN
 Dialogue: 3,0:00:07.37,0:00:08.30,Burst,,0,0,0,,{\pos(640,760)\fscx150\fscy150\t(0,120,\fscx100\fscy100)\frz-10}BRRR!
 Dialogue: 3,0:00:22.97,0:00:23.70,Burst,,0,0,0,,{\pos(380,620)\fscx150\fscy150\t(0,120,\fscx100\fscy100)\frz8}RAAWR!
-Dialogue: 2,0:00:25.20,0:00:28.50,Top,,0,0,0,,{\pos(510,300)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PART {\c&H00D4FF&}4?
+Dialogue: 2,0:00:25.20,0:00:26.83,Top,,0,0,0,,{\pos(510,300)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PART {\c&H00D4FF&}4?
 Dialogue: 0,0:00:01.51,0:00:02.16,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO YOU HIDE
 Dialogue: 0,0:00:02.16,0:00:02.64,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEHIND A
 Dialogue: 0,0:00:02.64,0:00:03.48,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00D4FF&}WATERFALL.{\c&HFFFFFF&}
@@ -61,8 +61,8 @@ Dialogue: 0,0:00:22.38,0:00:22.84,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(
 Dialogue: 0,0:00:22.84,0:00:23.36,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}POOL,
 Dialogue: 0,0:00:23.93,0:00:24.63,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND WALKS RIGHT
 Dialogue: 0,0:00:24.63,0:00:25.18,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00D4FF&}PAST.{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.38,0:00:25.91,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BUT {\c&H00D4FF&}SUMMER'S{\c&HFFFFFF&}
-Dialogue: 0,0:00:25.91,0:00:26.41,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COMING,
-Dialogue: 0,0:00:26.41,0:00:26.79,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THE
-Dialogue: 0,0:00:26.79,0:00:27.36,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATERFALL IS
-Dialogue: 0,0:00:27.36,0:00:28.12,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00D4FF&}SHRINKING.{\c&HFFFFFF&}
+Dialogue: 0,0:00:25.75,0:00:26.28,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BUT {\c&H00D4FF&}SUMMER'S{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.28,0:00:26.78,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COMING,
+Dialogue: 0,0:00:26.78,0:00:27.16,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THE
+Dialogue: 0,0:00:27.16,0:00:27.73,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATERFALL IS
+Dialogue: 0,0:00:27.73,0:00:28.49,Cap,,0,0,0,,{\pos(510,1385)}{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00D4FF&}SHRINKING.{\c&HFFFFFF&}

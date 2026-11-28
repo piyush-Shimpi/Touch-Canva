@@ -76,7 +76,7 @@ add(3, T(222), T(250), "Burst", 640, 760, "BRRR!", "BRRR!", "label", 130, 150, p
 add(3, T(690), T(712), "Burst", 380, 620, "RAAWR!", "RAAWR!", "label", 130, 150, pop=False,
     extra=r"\fscx150\fscy150\t(0,120,\fscx100\fscy100)\frz8")
 # cliffhanger tag over the shrinking falls
-add(2, T(757), T(856), "Top", 510, 300, "PART " + YEL + "4?", "PART 4?", "overlay", 96, 110)
+add(2, T(757), T(806), "Top", 510, 300, "PART " + YEL + "4?", "PART 4?", "overlay", 96, 110)
 # narration captions (not during the hook shot)
 for m, at in zip(meta, VO_AT):
     words = m["text"].split()

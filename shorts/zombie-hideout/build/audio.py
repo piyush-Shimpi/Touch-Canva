@@ -4,7 +4,7 @@ import numpy as np, soundfile as sf
 SR, DUR = 48000, 855 / 30
 N = int(SR * DUR)
 rng = np.random.default_rng(21)
-VO_AT = [0.05, 3.5, 6.95, 10.35, 13.55, 16.3, 19.8, 21.75, 23.9, 25.35]
+VO_AT = [0.05, 3.5, 6.95, 10.35, 13.55, 16.3, 19.8, 21.75, 23.9, 25.72]
 def T(f): return (f - 1) / 30
 def ta(n): return np.arange(n) / SR
 def place(buf, s, at, g=1.0):
